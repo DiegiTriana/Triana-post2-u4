@@ -53,3 +53,5 @@ Ejecutar los tests:
 mvn test
 
 ## Captura de pantalla
+![image alt](https://github.com/DiegiTriana/Triana-post2-u4/blob/07fec477d6ffc78666bdbaa787cfef1923ea3ab7/captura%201.png)
+![image alt](https://github.com/DiegiTriana/Triana-post2-u4/blob/07fec477d6ffc78666bdbaa787cfef1923ea3ab7/captura2.png)
